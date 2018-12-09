@@ -1,6 +1,7 @@
-# API Key
+#Authorizations
+## API Key
 
-# Service Account
+## Service Account
 
 # APIs
 ## Google Calendar
