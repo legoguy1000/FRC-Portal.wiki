@@ -47,4 +47,22 @@
    1. Click ** Facebook Login** **Settings** (https://developers.facebook.com/apps/APPID/fb-login/settings/)
    1. Make sure the following are enabled: **Client OAuth Login**, **Web OAuth Login**, **Enforce HTTPS**, **Use Strict Mode for Redirect URIs**
    1. Set the **Valid OAuth Redirect URIs** to the full url of your site with "/oauth" at the end.  For Example, https://portal.teamXXX.org/oauth (same as Google)
+1. Test Login
+   1. Update the local admin account with a real email address attached to a Facebook account OR use another user if able.
+   2. Try logging in.  First time logins will present the authorization and consent screen.
 # Microsoft
+1. Create a new application (https://apps.dev.microsoft.com/?mkt=en-us#/appList)
+1. Click **Add an App**
+1. Create a name and click continue.  DO NOT select guided setup.
+1. Copy your Application ID and input on the Login Settings Page
+1. Click **Generate New Password**
+1. Copy your Application Password and input on the Login Settings Page
+1. Click **Add Platform** and select **Web**
+1. Set the **Redirect URLs** to the full url of your site with "/oauth" at the end.  For Example, https://portal.teamXXX.org/oauth (same as Google)
+1. Click **Add** nest to Delegated Permissions under Microsoft Graph Permissions
+1. Select **email**, **openid**, **profile** from list
+1. Input the following under Profile: **Logo**, **Home page URL**, **Terms of Service URL**, **Privacy Statement URL**
+1. Click Save
+1. Test Login
+   1. Update the local admin account with a real email address attached to a Microsoft account OR use another user if able.
+   2. Try logging in.  First time logins will present the authorization and consent screen.
