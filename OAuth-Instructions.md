@@ -1,14 +1,50 @@
 # Google
-1. Go to the Google Cloud Console and create a new project (https://console.developers.google.com/projectcreate)
-1. Go to the Google Cloud Console Credentials Page (https://console.developers.google.com/apis/credentials)
-1. Click Create Credenitals
-1. Click OAuth Client ID
-1. Select Web Application
-1. Leave the name default or change it
-1. Set the **Authorized JavaScript origins** to be the full url of your site.  It must be https. For Example, https://portal.teamXXX.org
-1. Set the **Authorized redirect URIs** to the full url of your site with "/oauth" at the end.  For Example, https://portal.teamXXX.org/oauth
-1. Click create
-1. Copy your Client ID and Client Secret and input on the Login Settings Page
+1. Create OAuth Credentials
+   1. Go to the Google Cloud Console and create a new project (https://console.developers.google.com/projectcreate)
+   1. Go to the Google Cloud Console Credentials Page (https://console.developers.google.com/apis/credentials)
+   1. Click Create Credenitals
+   1. Click OAuth Client ID
+   1. Select Web Application
+   1. Leave the name default or change it
+   1. Set the **Authorized JavaScript origins** to be the full url of your site.  It must be https. For Example, https://portal.teamXXX.org
+   1. Set the **Authorized redirect URIs** to the full url of your site with "/oauth" at the end.  For Example, https://portal.teamXXX.org/oauth
+   1. Click create
+   1. Copy your Client ID and Client Secret and input on the Login Settings Page
+1. Set up OAuth Consent Screen (https://console.developers.google.com/apis/credentials/consent)
+   1. Set **Application Type** to public
+   1. Set the **Application Name**
+   1. Upload your team logo for the **Application Logo**
+   1. Select your *Support Email**
+   1. Input your **Application Homepage link**, **Application Privacy Policy link**, **Application Terms of Service link**
+1. Enable Google Plus API
+   1. Go to the Google Plus API Page (https://console.developers.google.com/apis/api/plus.googleapis.com/overview)
+   1. Click **Enable API**
+1. Test Login
+   1. Update the local admin account with a real email address attached to a google account OR use another user if able.
+   2. Try logging in.  First time logins will present the authorization and consent screen.
 # Facebook
-
+1. Go to the Facebook Developers Apps Page (https://developers.facebook.com/apps)
+1. Click Add a New App
+1. Name it anything and add a contact email
+1. Click Create App ID
+1. Go to Basic Settings (https://developers.facebook.com/apps/**APPID**/settings/basic/)
+1. Copy your App ID and App Secret and input on the Login Settings Page
+1. Fill in the listed input fields
+   1. Display Name
+   1. Contact Email
+   1. Privacy Policy URL
+   1. Terms of Service URL
+   1. App Icon
+   1. Business Use (should select Support my own Business)
+   1. Site URL (At the bottom of the page)
+1. Click Save
+1. Add Facebook Login
+   1. Click Products +
+   1. Select **Set Up Facebook Login**
+   1. Select **WWW**
+   1. Input your **Site URL**
+   1. Click **Save** and **Continue**
+   1. Click ** Facebook Login** **Settings** (https://developers.facebook.com/apps/APPID/fb-login/settings/)
+   1. Make sure the following are enabled: **Client OAuth Login**, **Web OAuth Login**, **Enforce HTTPS**, **Use Strict Mode for Redirect URIs**
+   1. Set the **Valid OAuth Redirect URIs** to the full url of your site with "/oauth" at the end.  For Example, https://portal.teamXXX.org/oauth (same as Google)
 # Microsoft
