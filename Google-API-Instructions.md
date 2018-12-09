@@ -19,8 +19,11 @@
 1. Upload to portal via upload button under Other Settings
 # APIs
 ## Google Calendar
-
+1. Go to Google Cloud Console (https://console.developers.google.com/apis/api/calendar-json.googleapis.com/overview)
+1. Click **Enable API**
 ## Google Drive
-
+1. Go to Google Cloud Console (https://console.developers.google.com/apis/api/drive.googleapis.com/overview)
+1. Click **Enable API**
 ## Google Sheets
-
+1. Go to Google Cloud Console (https://console.developers.google.com/apis/api/sheets.googleapis.com/overview)
+1. Click **Enable API**
