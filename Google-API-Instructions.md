@@ -1,4 +1,4 @@
-#Authorizations
+# Authorizations
 ## API Key
 
 ## Service Account
