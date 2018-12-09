@@ -1,8 +1,22 @@
 # Authorizations
 ## API Key
-
+1. Go to the Google Cloud Console (https://console.developers.google.com/apis/credentials).
+1. Select **Create Credential** and **API Key**
+1. Click **Edit** next to the API key
+1. Under **Application Restrictions**, select **IP Addresses** and input the IP Addresses of your web server.  For shared hosting, there may be more than 1 IP and there may be a mix of IPv4 and IPv6.
+1. Under **API Restrictions**, select the **Google Calendar API**
+1. Input into **Google API Key** field under Other Settings in portal
 ## Service Account
-
+1. Go to the Google Cloud Console (https://console.developers.google.com/apis/credentials).
+1. Click **Manage service accounts**
+1. Click **Create Service Account**
+1. Create a Name, ID, and Description
+1. DO NOT A A ROLE, click **continue**
+1. Add admins if you need to, not required.
+1. Click **Create Key**
+1. Select **JSON** and click **Create**
+1. Download JSON file and save to a secure location
+1. Upload to portal via upload button under Other Settings
 # APIs
 ## Google Calendar
 
