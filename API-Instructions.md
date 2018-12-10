@@ -18,7 +18,21 @@
 1. Download JSON file and save to a secure location
 1. Upload to portal via upload button under Other Settings
 ## Slack API Key
-
+1. Go to the Slack API Portal (https://api.slack.com/apps)
+1. Click **Create New App**
+1. Create a name and select your workspace.
+1. Select **OAuth & Permissions** and scroll down to Scopes.
+1. Add the following Permission Scopes
+  * chat:write:bot
+  * commands
+  * users:read
+  * users:read.email
+  * users.profile:read
+1. Click **Save Changes**
+1. If you can, add the IP address(es) of your server under Restrict API Token Usage
+1. Scroll back to the top and you should be able to click **Install App to Workspace**
+1. Copy the OAuth Access Token to the Slack API Input in your site
+* For additional Slack App integrations see [Full Slack Integration](https://asdf)
 # APIs
 ## Google Calendar
 1. Go to Google Cloud Console (https://console.developers.google.com/apis/api/calendar-json.googleapis.com/overview)
