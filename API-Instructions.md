@@ -23,11 +23,11 @@
 1. Create a name and select your workspace.
 1. Select **OAuth & Permissions** and scroll down to Scopes.
 1. Add the following Permission Scopes
-  * chat:write:bot
-  * commands
-  * users:read
-  * users:read.email
-  * users.profile:read
+   * chat:write:bot
+   * commands
+   * users:read
+   * users:read.email
+   * users.profile:read
 1. Click **Save Changes**
 1. If you can, add the IP address(es) of your server under Restrict API Token Usage
 1. Scroll back to the top and you should be able to click **Install App to Workspace**
