@@ -44,7 +44,7 @@
    1. Select **WWW**
    1. Input your **Site URL**
    1. Click **Save** and **Continue**
-   1. Click ** Facebook Login** **Settings** (https://developers.facebook.com/apps/APPID/fb-login/settings/)
+   1. Click **Facebook Login Settings** (https://developers.facebook.com/apps/APPID/fb-login/settings/)
    1. Make sure the following are enabled: **Client OAuth Login**, **Web OAuth Login**, **Enforce HTTPS**, **Use Strict Mode for Redirect URIs**
    1. Set the **Valid OAuth Redirect URIs** to the full url of your site with "/oauth" at the end.  For Example, https://portal.teamXXX.org/oauth (same as Google)
 1. Test Login
