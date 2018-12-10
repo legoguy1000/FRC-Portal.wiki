@@ -32,7 +32,7 @@
 1. If you can, add the IP address(es) of your server under Restrict API Token Usage
 1. Scroll back to the top and you should be able to click **Install App to Workspace**
 1. Copy the OAuth Access Token to the Slack API Input in your site
-* For additional Slack App integrations see [Full Slack Integration](https://asdf)
+* For additional Slack App integrations see [Full Slack Integration](https://github.com/legoguy1000/FRC-Portal/wiki/Full-Slack-Integration)
 # APIs
 ## Google Calendar
 1. Go to Google Cloud Console (https://console.developers.google.com/apis/api/calendar-json.googleapis.com/overview)
