@@ -1,7 +1,7 @@
 # Google
 1. Create OAuth Credentials
-   1. Go to the Google Cloud Console and create a new project (https://console.developers.google.com/projectcreate)
-   1. Go to the Google Cloud Console Credentials Page (https://console.developers.google.com/apis/credentials)
+   1. Go to the [Google Cloud Console](https://console.developers.google.com/projectcreate) and create a new project 
+   1. Go to the [Google Cloud Console Credentials](https://console.developers.google.com/apis/credentials) page
    1. Click Create Credenitals
    1. Click OAuth Client ID
    1. Select Web Application
@@ -10,20 +10,20 @@
    1. Set the **Authorized redirect URIs** to the full url of your site with "/oauth" at the end.  For Example, https://portal.teamXXX.org/oauth
    1. Click create
    1. Copy your Client ID and Client Secret and input on the Login Settings Page
-1. Set up OAuth Consent Screen (https://console.developers.google.com/apis/credentials/consent)
+1. Set up [OAuth Consent Screen](https://console.developers.google.com/apis/credentials/consent)
    1. Set **Application Type** to public
    1. Set the **Application Name**
    1. Upload your team logo for the **Application Logo**
    1. Select your *Support Email**
    1. Input your **Application Homepage link**, **Application Privacy Policy link**, **Application Terms of Service link**
 1. Enable Google Plus API
-   1. Go to the Google Plus API Page (https://console.developers.google.com/apis/api/plus.googleapis.com/overview)
+   1. Go to the [Google Plus API](https://console.developers.google.com/apis/api/plus.googleapis.com/overview) page
    1. Click **Enable API**
 1. Test Login
    1. Update the local admin account with a real email address attached to a google account OR use another user if able.
    2. Try logging in.  First time logins will present the authorization and consent screen.
 # Facebook
-1. Go to the Facebook Developers Apps Page (https://developers.facebook.com/apps)
+1. Go to the [Facebook Developers Console](https://developers.facebook.com/apps) page 
 1. Click Add a New App
 1. Name it anything and add a contact email
 1. Click Create App ID
@@ -51,7 +51,7 @@
    1. Update the local admin account with a real email address attached to a Facebook account OR use another user if able.
    2. Try logging in.  First time logins will present the authorization and consent screen.
 # Microsoft
-1. Create a new application (https://apps.dev.microsoft.com/?mkt=en-us#/appList)
+1. Go to the [Microsoft Developers Console](https://apps.dev.microsoft.com/?mkt=en-us#/appList)
 1. Click **Add an App**
 1. Create a name and click continue.  DO NOT select guided setup.
 1. Copy your Application ID and input on the Login Settings Page
