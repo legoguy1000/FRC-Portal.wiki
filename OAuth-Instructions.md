@@ -66,3 +66,15 @@
 1. Test Login
    1. Update the local admin account with a real email address attached to a Microsoft account OR use another user if able.
    2. Try logging in.  First time logins will present the authorization and consent screen.
+# Amazon 
+1. Go to the [Amazon Developers Console](https://developer.amazon.com/settings/console/securityprofile/overview.html)
+1. Create a security profile
+   * https://developer.amazon.com/docs/login-with-amazon/register-web.html#create-a-new-security-profile
+1. Go to **Web Settings**
+1. Copy your Client ID and Client Secret and input on the Login Settings Page
+1. Set the **Allowed Origins** to the full url of your site
+1. Set the **Allowed Return URLs** to the full url of your site with "/oauth" at the end.  For Example, https://portal.teamXXX.org/oauth (same as Google)
+1. Click Save
+1. Test Login
+   1. Update the local admin account with a real email address attached to a Amazon account OR use another user if able.
+   2. Try logging in.  First time logins will present the authorization and consent screen.
