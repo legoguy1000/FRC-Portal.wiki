@@ -76,3 +76,12 @@
 1. Test Login
    1. Update the local admin account with a real email address attached to a Amazon account OR use another user if able.
    2. Try logging in.  First time logins will present the authorization and consent screen.
+# Github 
+1. Go to the [Github Developers Console](https://github.com/settings/developers)
+1. Create a new OAuth App
+1. Set the **Authorization callback URL** to the full url of your site with "/oauth" at the end.  For Example, https://portal.teamXXX.org/oauth (same as Google)
+1. Copy your Client ID and Client Secret and input on the Login Settings Page
+1. Click Save
+1. Test Login
+   1. Update the local admin account with a real email address attached to a Amazon account OR use another user if able.
+   2. Try logging in.  First time logins will present the authorization and consent screen.
