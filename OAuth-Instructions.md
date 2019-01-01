@@ -16,9 +16,7 @@
    1. Upload your team logo for the **Application Logo**
    1. Select your *Support Email**
    1. Input your **Application Homepage link**, **Application Privacy Policy link**, **Application Terms of Service link**
-1. Enable Google Plus API
-   1. Go to the [Google Plus API](https://console.developers.google.com/apis/api/plus.googleapis.com/overview) page
-   1. Click **Enable API**
+1. **Google Plus API is deprecated and no longer needed**
 1. Test Login
    1. Update the local admin account with a real email address attached to a google account OR use another user if able.
    2. Try logging in.  First time logins will present the authorization and consent screen.
