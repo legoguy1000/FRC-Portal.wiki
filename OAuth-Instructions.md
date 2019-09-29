@@ -7,7 +7,7 @@
    1. Select Web Application
    1. Leave the name default or change it
    1. Set the **Authorized JavaScript origins** to be the full url of your site.  It must be https. For Example, https://portal.teamXXX.org
-   1. Set the **Authorized redirect URIs** to the full url of your site with "/oauth" at the end.  For Example, https://portal.teamXXX.org/oauth
+   1. Set the **Authorized redirect URIs** to the full url of your site with "/oauth" at the end.  For Example, https://portal.teamXXX.org/oauth/google
    1. Click create
    1. Copy your Client ID and Client Secret and input on the Login Settings Page
 1. Set up [OAuth Consent Screen](https://console.developers.google.com/apis/credentials/consent)
@@ -44,7 +44,7 @@
    1. Click **Save** and **Continue**
    1. Click **Facebook Login Settings** (https://developers.facebook.com/apps/APPID/fb-login/settings/)
    1. Make sure the following are enabled: **Client OAuth Login**, **Web OAuth Login**, **Enforce HTTPS**, **Use Strict Mode for Redirect URIs**
-   1. Set the **Valid OAuth Redirect URIs** to the full url of your site with "/oauth" at the end.  For Example, https://portal.teamXXX.org/oauth (same as Google)
+   1. Set the **Valid OAuth Redirect URIs** to the full url of your site with "/oauth" at the end.  For Example, https://portal.teamXXX.org/oauth/facebook
 1. Test Login
    1. Update the local admin account with a real email address attached to a Facebook account OR use another user if able.
    2. Try logging in.  First time logins will present the authorization and consent screen.
@@ -56,7 +56,7 @@
 1. Click **Generate New Password**
 1. Copy your Application Password and input on the Login Settings Page
 1. Click **Add Platform** and select **Web**
-1. Set the **Redirect URLs** to the full url of your site with "/oauth" at the end.  For Example, https://portal.teamXXX.org/oauth (same as Google)
+1. Set the **Redirect URLs** to the full url of your site with "/oauth" at the end.  For Example, https://portal.teamXXX.org/oauth/microsoft
 1. Click **Add** nest to Delegated Permissions under Microsoft Graph Permissions
 1. Select **email**, **openid**, **profile** from list
 1. Input the following under Profile: **Logo**, **Home page URL**, **Terms of Service URL**, **Privacy Statement URL**
@@ -71,7 +71,7 @@
 1. Go to **Web Settings**
 1. Copy your Client ID and Client Secret and input on the Login Settings Page
 1. Set the **Allowed Origins** to the full url of your site
-1. Set the **Allowed Return URLs** to the full url of your site with "/oauth" at the end.  For Example, https://portal.teamXXX.org/oauth (same as Google)
+1. Set the **Allowed Return URLs** to the full url of your site with "/oauth" at the end.  For Example, https://portal.teamXXX.org/oauth/amazon
 1. Click Save
 1. Test Login
    1. Update the local admin account with a real email address attached to a Amazon account OR use another user if able.
@@ -79,9 +79,19 @@
 # Github 
 1. Go to the [Github Developers Console](https://github.com/settings/developers)
 1. Create a new OAuth App
-1. Set the **Authorization callback URL** to the full url of your site with "/oauth" at the end.  For Example, https://portal.teamXXX.org/oauth (same as Google)
+1. Set the **Authorization callback URL** to the full url of your site with "/oauth" at the end.  For Example, https://portal.teamXXX.org/oauth/github
 1. Copy your Client ID and Client Secret and input on the Login Settings Page
 1. Click Save
 1. Test Login
    1. Update the local admin account with a real email address attached to a Amazon account OR use another user if able.
+   2. Try logging in.  First time logins will present the authorization and consent screen.
+# Discord
+1. Go to the [Discord Developers Portal](https://discordapp.com/developers/applications/)
+1. Create a new Application
+1. Add a name and click  Create
+1. Copy your Client ID and Client Secret and input on the Login Settings Page
+1. Click OAuth2 and click Add Redirect
+1. Set the **Redirect URL** to the full url of your site with "/oauth" at the end.  For Example, https://portal.teamXXX.org/oauth/discord
+1. Click Save
+1. Test Login
    2. Try logging in.  First time logins will present the authorization and consent screen.
